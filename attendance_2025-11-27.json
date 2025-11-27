@@ -1,0 +1,30 @@
+[
+    {
+        "student_id": "12345",
+        "status": "absent"
+    },
+    {
+        "student_id": "12345",
+        "status": "absent"
+    },
+    {
+        "student_id": "12345",
+        "status": "absent"
+    },
+    {
+        "student_id": "12345",
+        "status": "absent"
+    },
+    {
+        "student_id": "1234567",
+        "status": "present"
+    },
+    {
+        "student_id": "1234567",
+        "status": "present"
+    },
+    {
+        "student_id": "67890",
+        "status": "absent"
+    }
+]
